@@ -1,6 +1,6 @@
 **Submitted by:** TBD
 
-**Group Members:** Tao Lin (tlin2024@terpmail.umd.edu), Ryan ()
+**Group Members:** Tao Lin (tlin2024@terpmail.umd.edu), Ryan Bastianelli (rbastian@terpmail.umd.edu)
 
 **App Description:** A simple random password generator.
 
