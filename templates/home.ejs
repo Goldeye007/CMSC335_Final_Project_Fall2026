@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="utf-8">
+        <title>Random Password Generator</title>
+    </head>
+
+    <body>
+        <h1>Random Password Generator</h1>
+            <form id="form" action="http://localhost:<%- port %>/result" method="post">
+                <label for="passwordLen">Password Length: </label> 
+                <input id=passwordLen type="number" name="length" min="8" max="16" step="1" value="8">
+                <br><br>
+                <label><input class="passwordStrength" name="strength" type="radio" value="Weak"> Weak</label> 
+                <label><input class="passwordStrengh" name="strength" type="radio" value="Strong"> Strong</label> 
+                <br><br>
+                <hr>
+                <input class="button" type="reset" value="Reset">
+                <input class="button" type="submit" value="Generate Password">
+            </form>
+    </body>
+</html>
