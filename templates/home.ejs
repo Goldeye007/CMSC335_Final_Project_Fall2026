@@ -3,20 +3,33 @@
     <head> 
         <meta charset="utf-8">
         <title>Random Password Generator</title>
+        <link rel="stylesheet" href="../style.css">
     </head>
 
     <body>
         <h1>Random Password Generator</h1>
-            <form id="form" action="http://localhost:<%- port %>/result" method="post">
+            <form id="form" action="/result" method="post">
                 <label for="passwordLen">Password Length: </label> 
                 <input id=passwordLen type="number" name="length" min="8" max="16" step="1" value="8">
                 <br><br>
-                <label><input class="passwordStrength" name="strength" type="radio" value="Weak"> Weak</label> 
+                <label><input class="passwordStrength" name="strength" type="radio" value="Weak" checked> Weak</label> 
                 <label><input class="passwordStrengh" name="strength" type="radio" value="Strong"> Strong</label> 
                 <br><br>
+                <label for="username">Username (optional): </label>
+                <input id="username" name="username" type="text" size="30" placeholder="Leave this blank to not save"> 
                 <hr>
                 <input class="button" type="reset" value="Reset">
                 <input class="button" type="submit" value="Generate Password">
             </form>
+            <hr>
+            <h3> Weak vs Strong Password Differences:</h3>
+            <p><strong>Weak Password:</strong> Only has lowercase letters and numbers</p>
+            <p><strong>Strong Password:</strong> Includes lower and upper case letters, numbers, and special characters (guaranteed to have at least one of each type)</p>
+            <hr>
+            <p>***WARNING: Do NOT input username if you plan to actually use the password since it is publicaly accessible. Storing is just for demonstration purposes of MongoDB utilization.***</p>
+            <hr>
+
+
+            <a href="/lookup">Lookup Passwords</a>
     </body>
 </html>

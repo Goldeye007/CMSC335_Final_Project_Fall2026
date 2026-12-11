@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="utf-8">
+        <title>Password Lookup</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+
+    <body>
+        <h1>Random Password Generator Lookup</h1>
+        <p>Enter a username to retrieve saved passwords from MongoDB:</p>
+            <form id="form" action="/lookup" method="get">
+                <label for="searchUsername">Username: </label>
+                <input id="searchUsername" type="text" name="searchUsername" size="30" value="<%= searchUsername %>" required>
+                <input class="button" type="submit" value="Find Passwords">
+            </form>
+
+            <hr>
+
+            <% if(searchUsername.length > 0) { %>
+                <h2>Passwords for <%= searchUsername %>:</h2>
+
+                <% if (passwords.length > 0) { %>
+                    <% passwords.forEach(curr => { %>
+                        <div class="passwordEntry">
+                            <hr>
+                            <strong>Password: </strong><%= curr.password %><br>
+                            <strong>Strength: </strong><%= curr.strength %><br>
+                            <strong>Time: </strong><%= curr.timeGenerated %><br>
+                            <strong>QR Code: </strong>
+                            <% if (curr.qrURI != null) { %>
+                                <img src="<%- curr.qrURI %>" alt="QR Code">
+                            <% } else {%>
+                                No QR Code Avaliable
+                            <% } %>
+                        </div>
+                    <% }) %>
+                <% } else { %>
+                    <hr>
+                    No saved passwords found
+                <% } %>
+            <% } %>
+            <hr>
+            <a href="/">Generate new password</a>
+    </body>
+</html>

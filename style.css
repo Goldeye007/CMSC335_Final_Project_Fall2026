@@ -1,0 +1,43 @@
+@import url('https://fonts.google.com/specimen/Manrope');
+
+html {
+    font-size: 16px;
+    background-color: white;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+
+    border: 8px outset #124E66;
+    padding: 16px 24px;
+    max-width: 70vh;
+    margin: 40px auto;
+    color: #2E3944;
+    background-color: #D3D9D4;
+}
+
+
+
+h1, h2, h3 {
+    color: #212A31;
+}
+
+.button {
+    font-family: 'Manrope', sans-serif;
+    padding: 8px 8px;
+    border: 2px solid #124E66;
+    border-radius: 2px;
+    background-color: #748D92;
+    color: white
+
+}
+
+a:visited, a:link {
+    color: #124E66;
+    font-weight: 700;
+}
+
+a:hover {
+    color: #212A31;
+}
+

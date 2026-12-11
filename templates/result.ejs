@@ -2,13 +2,32 @@
 <html lang="en">
     <head> 
         <meta charset="utf-8">
-        <title>Random Password Generator</title>
+        <title>Random Password Generator Results</title>
+        <link rel="stylesheet" href="/style.css">
     </head>
 
     <body>
-        <h1>Random Password Generator</h1>
+        <h1>Random Password Generator Results</h1>
             <strong>Your new password: </strong><%- password%>
             <br><br>
-            <a href="/">Generate new password</a>
+            <strong>Generated on: </strong><%- timeGenerated%>
+            <br><br>
+            <% if (qrURI) { %>
+                <strong>QR Code Representing Password:</strong><br>
+                (for simple transfer to smartphone)
+                <br>
+                <img src="<%- qrURI %>" alt="QR Code Representing Password">
+            <% } else { %>2
+                <p>QR Code Unavailable</p>
+            <% } %>
+            <br><br>
+            <% if (username) { %>
+                <strong>Saved to Mongoose under: <%- username %></strong>
+            <% } else { %>
+                <strong>Not saved to Mongoose (no username provided)</strong>
+            <% } %>
+            <hr>
+            <a href="/">Generate New Password</a> | 
+            <a href="/lookup">Lookup Passwords</a>
     </body>
 </html>
