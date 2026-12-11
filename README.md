@@ -2,11 +2,11 @@
 
 **Group Members:** Tao Lin (tlin2024@terpmail.umd.edu), Ryan Bastianelli (rbastian@terpmail.umd.edu)
 
-**App Description:** A simple random password generator.
+**App Description:** A password generator that generates weak or strong random passwords of changable length, generates a scannable QR code for each password, and optionally records the password, QR Code, and time to MongoDB under a username for easy retreival.
 
 **YouTube Video Link:** TBD
 
-**APIs:** TBD
+**APIs:** Time API (https://timeapi.io/), QR Code Generator API (https://goqr.me/api/)
 
 **Contact Email:** tlin2024@terpmail.umd.edu
 
